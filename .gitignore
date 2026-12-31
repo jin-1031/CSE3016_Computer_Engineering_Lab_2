@@ -1,0 +1,13 @@
+.Xil/
+*.runs/
+*.cache/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.jou
+*.log
+*.vvp
+*.vcd
+*.wdb
+*.bit
